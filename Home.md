@@ -13,5 +13,5 @@ history_output does _not_:
 - Halt on error detection
 
 ## Documentation
-- [hist_output API](https://github.com/ESMCI/history_output/wiki/hist_output_API)
-- [hist_output internals](https://github.com/ESMCI/history_output/wiki/hist_output_internals)
+- [History Output API](https://github.com/ESMCI/history_output/wiki/History-Output-API)
+- [History Output Internals](https://github.com/ESMCI/history_output/wiki/History-Output-Internals)
